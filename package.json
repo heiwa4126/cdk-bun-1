@@ -9,9 +9,10 @@
 		"bootstrap": "cdk bootstrap --express",
 		"diff": "cdk diff",
 		"destroy": "cdk destroy --express",
-		"format": "oxfmt",
-		"lint": "oxlint",
-		"check": "oxfmt && oxlint --fix",
+		"format": "bun fmt",
+		"lint": "bun check --no-script",
+		"check": "bun fmt && bun check --no-script",
+		"lint-tsc": "tsc --noEmit",
 		"curl": "curl \"$(jq .CdkBun1Stack.fnUrl outputs.json -r)\""
 	},
 	"dependencies": {

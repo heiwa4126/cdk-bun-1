@@ -12,7 +12,7 @@ export class CdkBun1Stack extends cdk.Stack {
 		const fn = new NodejsFunction(this, "lambda1", {
 			entry: "lambda/app1/index.ts",
 			handler: "handler",
-			runtime: lambda.Runtime.NODEJS_24_X,
+			runtime: lambda.Runtime.NODEJS_26_X,
 			bundling: {
 				minify: true, // minifyオプションを有効にする
 				format: OutputFormat.ESM // ES Modulesを使用する
